@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adivina dónde está la carta </title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="portada-body">
+  <div class="corazones-bg" id="corazones-bg"></div>
+
+  <main class="portada-card juego-card">
+    <span class="badge-fecha">Minijuego </span>
+    <h1>¿Dónde está la carta de amor?</h1>
+    <p id="instruccion-vasos">Toca los vasos para levantarlos y encontrar tu carta.</p>
+
+    <div class="vasos-contenedor">
+      <button type="button" class="vaso-btn" data-vaso="1">
+        <span class="vaso-icono">🥤</span>
+        <span class="vaso-texto">Vaso 1</span>
+      </button>
+
+      <button type="button" class="vaso-btn" data-vaso="2">
+        <span class="vaso-icono">🥤</span>
+        <span class="vaso-texto">Vaso 2</span>
+      </button>
+
+      <button type="button" class="vaso-btn" data-vaso="3">
+        <span class="vaso-icono">🥤</span>
+        <span class="vaso-texto">Vaso 3</span>
+      </button>
+    </div>
+
+    <div id="resultado-vasos" class="resultado-vasos oculto"></div>
+
+    <a href="principal.html" id="btn-enter-final" class="btn-entrar oculto">Enter </a>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
